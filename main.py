@@ -10,7 +10,7 @@ ENTRY = (
 def main():
     print(ENTRY)
     os.makedirs("/output", exist_ok=True)
-    with open("/output/output.txt", "w", encoding="utf-8") as f:
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY + "\n")
 
 
